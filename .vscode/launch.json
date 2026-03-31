@@ -1,0 +1,31 @@
+{
+    "configurations": [
+        {
+            "name": "wifi_embedded_mqtt_client_soc_silabs_debug:default_config",
+            "cwd": "${workspaceFolder}",
+            "type": "cortex-debug",
+            "request": "launch",
+            "serverpath": "C:\\Users\\ContractRnD\\.silabs\\slt\\installs\\archive\\exx32-v6.0.29\\JLinkGDBServerCL.exe",
+            "servertype": "jlink",
+            "gdbPath": "C:\\Users\\ContractRnD\\.silabs\\slt\\installs\\archive\\exx32-v6.0.29\\arm-none-eabi-gdb.exe",
+            "device": "siwg917m111mgtba",
+            "svdFile": "C:\\Users\\CONTRA~1\\AppData\\Local\\Temp\\silabs_extension\\silabs_extension\\svd\\SIWG917Y111MGABA.svd",
+            "runToEntryPoint": "main",
+            "rtos": "FreeRTOS",
+            "showDevDebugOutput": "raw",
+            "executable": "c:/Users/ContractRnD/SimplicityStudio/v6_workspace/wifi_embedded_mqtt_client_soc/cmake_gcc/build/base/wifi_embedded_mqtt_client_soc.out",
+            "preLaunchTask": "wifi_embedded_mqtt_client_soc_silabs_debug:default_config_combined",
+            "breakAfterReset": true,
+            "serialNumber": "446020768",
+            "overrideLaunchCommands": [
+                "exec-file c:/Users/ContractRnD/SimplicityStudio/v6_workspace/wifi_embedded_mqtt_client_soc/cmake_gcc/build/base/wifi_embedded_mqtt_client_soc.out",
+                "symbol-file c:/Users/ContractRnD/SimplicityStudio/v6_workspace/wifi_embedded_mqtt_client_soc/cmake_gcc/build/base/wifi_embedded_mqtt_client_soc.out"
+            ],
+            "overrideResetCommands": [
+                "monitor reset",
+                "set $pc = __Vectors[1]",
+                "set $sp = __Vectors[0]"
+            ]
+        }
+    ]
+}
